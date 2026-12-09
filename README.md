@@ -12,7 +12,7 @@ Spatial partitions are a tool utilized for large amounts of like objects that in
 ## Command
 [Github](https://github.com/kyleBanister/cubeathon/tree/custom-cubeathon)
 [WebGL](https://kylebanister.github.io/cubeathon/)
-[Reference]https://refactoring.guru/design-patterns/command)
+[Reference](https://refactoring.guru/design-patterns/command)
 
 Commands are a way of saving instructions as an object. As such, they may be used to manipulate the record of instructions, such as by replaying and reversing.
 
